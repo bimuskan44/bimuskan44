@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi👋 I am Muskan Bi. 
+I'm currently learning programming and I am an Engineering Student in Teerthanker Mahaveer University Moradabad.
 
 <!--
 **bimuskan44/bimuskan44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
